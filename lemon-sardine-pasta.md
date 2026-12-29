@@ -12,16 +12,16 @@
 
 ## Instructions
 1. **Prepare the sauté**  
-   - Heat olive oil in a skillet over low heat.  
-   - Add the onion (with seasoning, if desired) and cook gently for about 5 minutes, until soft and translucent but not browned.  
+   - Heat **2–3 tbsp olive oil** in a skillet over low heat.  
+   - Add **1 finely chopped medium onion** (with seasoning, if desired) and cook gently for about 5 minutes, until soft and translucent but not browned.  
 
 2. **Cook the pasta**  
    - Meanwhile, bring a pot of salted water to a boil.  
-   - Cook the spaghetti according to package instructions until al dente.  
+   - Cook **250 g spaghetti** according to package instructions until al dente.  
    - Reserve ½ cup of cooking water before draining.  
 
 3. **Make the sardine mixture**  
-   - Add lemon zest, the sardines (with their oil), and a pinch of salt to the skillet with the onion.  
+   - Add the **zest of 1 lemon**, **2 cans of sardines** with their oil and a pinch of salt to the skillet with the onion.  
    - Cook for 2–3 minutes, breaking up the sardines and mixing well.  
 
 4. **Combine pasta and sauce**  
@@ -29,7 +29,7 @@
    - Toss well to coat, adding a splash of reserved cooking water if needed to loosen the sauce.  
 
 5. **Finish the dish**  
-   - Stir in chopped coriander and drizzle with extra olive oil.  
+   - Stir in **2 tbsp chopped coriander** and drizzle with extra olive oil.  
    - Garnish with more fresh coriander and a sprinkle of Parmesan cheese.  
 
 ## Serving Suggestion

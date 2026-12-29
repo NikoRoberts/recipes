@@ -47,15 +47,15 @@
 ## Instructions
 
 ### 1. Quick Pickled Cucumber
-- Combine cucumber, vinegar, sugar, and salt.
+- Combine **1–2 thinly sliced cucumbers**, **2–3 tbsp rice wine vinegar**, **1–2 tsp sugar** and **½ tsp salt**.
 - Mix and let sit for **15 minutes**.
-- Add chili flakes, sesame seeds, and spring onions.
-- Reserve some of the pickling liquid for the sauce.
+- Add **1 tsp Korean chili flakes**, **1 tsp toasted sesame seeds** and **1–2 tbsp sliced spring onions**.
+- Reserve **2–3 tbsp pickling liquid** for the sauce.
 
 ---
 
 ### 2. Crispy Potatoes
-- Boil potatoes in salted water until tender.
+- Boil **400–500 g new potatoes** in salted water until tender.
 - Drain and place on a tray.
 - Crush lightly using another tray or glass.
 - Drizzle with olive oil and salt.
@@ -64,7 +64,7 @@
 ---
 
 ### 3. Cook the Chicken
-- Lightly salt chicken thighs.
+- Lightly salt **4 skin-on, bone-in chicken thighs**.
 - Pat dry just before cooking.
 
 - Place in a **cold pan, skin-side down (no oil)**.
@@ -72,7 +72,7 @@
 - Slowly render fat and cook until skin is golden and crisp.
 - Flip once they release easily.
 
-- Brush generously with gochujang.
+- Brush generously with **2–3 tbsp gochujang**.
 - Transfer to oven and cook for **5–10 minutes** until internal temp reaches **75°C**.
 - Rest the chicken.
 
@@ -81,23 +81,23 @@
 ### 4. Make the Pan Sauce
 - Pour off ~80% of the fat (reserve for future cooking).
 
-- On low heat, add shallots and cook until translucent.
-- Add ginger → cook 1 minute.
-- Add garlic → cook until fragrant.
+- On low heat, add **1 finely diced shallot** and cook until translucent.
+- Add **1 tsp grated ginger** and cook for 1 minute.
+- Add **1–2 grated garlic cloves** and cook until fragrant.
 
-- Stir in gochujang (keep heat low to avoid burning).
-- Deglaze with soju (or alternative).
+- Stir in **1–2 tbsp gochujang** (keep heat low to avoid burning).
+- Deglaze with **60 ml soju** (or sake or white wine).
 - Reduce until slightly thick/jammy.
 
-- Add stock and simmer until reduced by half.
-- Add reserved pickle juice and reduce again by half.
+- Add **120 ml chicken stock or kombu dashi** and simmer until reduced by half.
+- Add **2–3 tbsp reserved pickle juice** and reduce again by half.
 
-- Turn off heat and whisk in butter until glossy.
+- Turn off heat and whisk in **1–2 tbsp butter** until glossy.
 
 ---
 
 ### 5. Gochujang Mayo
-- Mix mayo, gochujang, vinegar, sesame oil, and honey.
+- Mix **2 tbsp mayo**, **1 tsp gochujang**, **1 tsp rice wine vinegar**, **½ tsp sesame oil** and **1 tsp honey**.
 - Adjust to taste (sweet/spicy balance).
 
 ---

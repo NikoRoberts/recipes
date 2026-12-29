@@ -35,7 +35,7 @@ This comforting orzotto uses orzo cooked risotto-style in vegetable stock, enric
 
 ### 1. Start the orzotto  
 Heat **1 tbsp olive oil** in a wide saucepan over medium heat.  
-Add the **finely chopped shallot** and cook for **3–4 minutes** until soft.  
+Add **1 large finely chopped shallot** and cook for **3–4 minutes** until soft.  
 Stir in **2 minced garlic cloves** and cook for **30 seconds** until fragrant.
 
 ### 2. Toast the orzo  
@@ -55,8 +55,8 @@ Stir in **3 tbsp tahini** to make the orzotto creamy.
 Season with salt and black pepper.
 
 ### 5. Make the green miso sauce  
-Blanch the **kale/cavolo nero** in boiling water for **1 minute**, then drain and squeeze dry.  
-Blend with **1½ tbsp white miso**, **lemon juice**, and **2–4 tbsp water** until smooth and vibrant.
+Blanch **80 g kale or cavolo nero** in boiling water for **1 minute**, then drain and squeeze dry.  
+Blend with **1½ tbsp white miso**, the **juice of ½ lemon**, and **2–4 tbsp water** until smooth and vibrant.
 
 ### 6. Serve  
 Spoon the orzotto into bowls.  
@@ -74,4 +74,4 @@ Drizzle with **green miso sauce**, extra **runny tahini**, and finish with **lem
 ## ✨ Variations
 - Swap broccoli for peas, asparagus, or spinach  
 - Add toasted seeds (pumpkin, sesame) for crunch  
-- Stir in nutritional yeast for extra savoury depth  
+- Stir in nutritional yeast for extra savoury depth

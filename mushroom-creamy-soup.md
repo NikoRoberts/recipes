@@ -23,12 +23,12 @@
 ## Method
 
 ### 1. Cook the Aromatics
-1. Melt **2 tbsp butter** in a large pot over medium heat.
+1. Heat **2 tbsp butter or oil** in a large pot over medium heat.
 2. Add **2 finely chopped onions** and **2 minced garlic cloves** and cook for about **5 minutes** until soft and fragrant.
 
 ### 2. Cook the Vegetables
 1. Add **600 g sliced mushrooms**, **1/2 sliced leek**, and **1 diced carrot**.
-2. Stir in **1 tsp turmeric**, **1 tbsp fresh thyme**, **1 tsp Worcestershire sauce**, and a pinch of **salt and black pepper**.
+2. Stir in **1 tsp turmeric**, **1 tbsp fresh thyme** (or **1 tsp dried**), **1 tsp Worcestershire sauce**, and a pinch of **salt and black pepper**.
 3. Cook for about **5 minutes** until the mushrooms soften and release their moisture.
 
 ### 3. Simmer the Soup

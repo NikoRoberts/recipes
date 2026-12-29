@@ -19,20 +19,20 @@
 ## Instructions
 
 1. **Prepare the tofu**  
-   - Tear tofu into bite-sized chunks.  
-   - Coat evenly in cornstarch.  
+   - Tear **1 block of tofu** into bite-sized chunks.  
+   - Coat evenly in **1 tbsp cornstarch**.  
    - Roast in the oven or air fryer until crisp.  
 
 2. **Prepare rice & vegetables**  
-   - Cook rice according to packet instructions.  
-   - Slice cabbage finely.  
-   - Steam or boil broccoli until tender.  
+   - Cook **350 g white rice** according to packet instructions.  
+   - Finely slice **½ red cabbage**.  
+   - Steam or boil **250 g trimmed broccoli** until tender.  
 
 3. **Make the sauce**  
    - Heat a little oil in a frying pan.  
-   - Add tomato paste and cook briefly.  
-   - Stir in hoisin sauce, soy sauce, vinegar, sugar, and sesame oil.  
-   - Add water and simmer for a few minutes until slightly thickened.  
+   - Add **1 tbsp tomato paste** and cook briefly.  
+   - Stir in **2 tsp hoisin sauce**, **1 tbsp soy sauce**, **1 tbsp rice vinegar**, **1 tbsp sugar** and **1 tbsp sesame oil**.  
+   - Add **400 ml water** and simmer for a few minutes until slightly thickened.  
 
 4. **Combine**  
    - Add crispy tofu to the sauce and toss to coat.  
@@ -43,4 +43,4 @@
    - Garnish with sesame seeds and spring onion.  
 
 ## Serving Suggestion
-Best enjoyed hot as a complete one-bowl meal.  
+Best enjoyed hot as a complete one-bowl meal.

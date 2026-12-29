@@ -29,7 +29,7 @@ This recipe recreates and improves the version you remember: beetroots, rosemary
 
 ### 1. Roast the beet mixture  
 1. Preheat oven to **200°C**.  
-2. Place **500 g beet wedges**, **4 unpeeled garlic cloves**, **3–4 rosemary sprigs**, and **70 g walnuts** onto a sheet of baking paper or parchment.  
+2. Place **3 medium beetroots** (about **500 g**), cut into wedges, **4 unpeeled garlic cloves**, **3–4 rosemary sprigs**, and **70 g walnuts** onto a sheet of baking paper or parchment.  
 3. Drizzle with **30 ml olive oil** and **30 ml balsamic vinegar**, and season with **salt & pepper**.  
 4. Fold into a sealed parcel (en papillote).  
 5. Roast for **40–50 minutes**, until the beets are completely tender.  
@@ -42,7 +42,7 @@ This recipe recreates and improves the version you remember: beetroots, rosemary
 ### 3. Blend the sauce  
 1. Squeeze the roasted garlic from their skins into a blender.  
 2. Add the rest of the roasted contents: **beets**, **walnuts**, and **a few rosemary leaves** (discard tough stems).  
-3. Add **15 g honey** (optional).  
+3. If desired, add **15 g honey** or **½ tsp sugar**.  
 4. Start blending with **100 ml** of the reserved pasta water.  
 5. Add more pasta water gradually (up to **250 ml total**) until the sauce becomes smooth, pourable, and creamy.  
 6. Taste and adjust:  

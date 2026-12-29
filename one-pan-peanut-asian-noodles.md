@@ -30,23 +30,23 @@
 ## Instructions
 
 1. **Prep everything**
-   - Finely slice kale (remove tough stems).
+   - Remove the tough stems and finely slice **1–2 cups kale**.
    - Chop all aromatics and set aside.
 
 2. **Make the sauce base**
-   - In a large heatproof pan or bowl, combine:
-     peanut butter, soy sauce, vinegar, chilli crisp,
-     garlic, ginger, spring onion, shallot, sesame seeds, and chilli.
+   - In a large heatproof pan or bowl, combine **2 tbsp crunchy peanut butter**, **2 tbsp soy sauce**, **2 tbsp rice wine vinegar** and **2 tsp chilli crisp**.
+     Mix in **1 tbsp minced garlic**, **1 tbsp minced ginger**, **2 tbsp sliced spring onion**,
+     **2 tbsp diced shallot**, **2 tbsp toasted sesame seeds** and **1 small sliced red chilli**.
 
 3. **Heat the oil**
-   - Heat neutral oil until very hot (just starting to smoke).
+   - Heat **80 ml neutral oil** until very hot (just starting to smoke).
 
 4. **Bloom the aromatics**
    - Carefully pour the hot oil over the mixture.
    - Stir/whisk immediately to create a glossy sauce.
 
 5. **Cook noodles + kale**
-   - Cook noodles according to packet instructions.
+   - Cook **2 portions of noodles** according to packet instructions.
    - In the last **1–2 minutes**, add the sliced kale to the boiling water.
    - Reserve ~½ cup noodle cooking water before draining.
 

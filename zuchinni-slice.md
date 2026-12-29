@@ -22,11 +22,11 @@
    - Grease and line a rectangular baking dish (approx. 20 × 30 cm).  
 
 2. **Prepare zucchini**  
-   - Grate zucchini and squeeze out excess liquid using a clean tea towel.  
+   - Grate **5 medium zucchinis** (about **4–5 cups**) and squeeze out excess liquid using a clean tea towel.  
 
 3. **Mix batter**  
-   - In a large bowl, combine zucchini, onion, cheese, flour, eggs, olive oil, garlic, sun-dried tomatoes, salt, and pepper.  
-   - Stir until well combined.  
+   - Combine the squeezed zucchini with **1 large chopped onion**, **1 cup grated cheese** and **1 cup self-raising flour**.  
+   - Stir in **5 lightly beaten eggs**, **½ cup olive oil**, **2 minced garlic cloves**, **⅓ cup chopped sun-dried tomatoes**, **1 tsp salt** and **½ tsp black pepper** until well combined.  
    - Add fresh herbs if using.  
 
 4. **Bake**  

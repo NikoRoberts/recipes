@@ -47,7 +47,7 @@ It’s inexpensive, deeply flavourful, and one of those dishes that tastes even 
 ### 3. Assemble the Bake  
 - Preheat oven to **200 °C (400 °F)**.  
 - Spread half of the mashed potatoes in a greased baking dish.  
-- Layer the **sardines** (flaked, oil reserved) and leek mixture over top.  
+- Drain **3 × 120 g tins of sardines**, reserve the oil and flake the fish. Layer the sardines and leek mixture over the mash.  
 - Cover with the remaining mash, drizzle with a little sardine oil, and scatter **80 g grated cheese**.  
 
 ### 4. Bake  
@@ -65,4 +65,4 @@ It’s inexpensive, deeply flavourful, and one of those dishes that tastes even 
 
 ## 🍋 Serving Suggestions
 - Serve with a **fennel and cucumber salad** for contrast.  
-- Add a drizzle of **lemony yogurt sauce** (Greek yogurt + lemon + dill). 
+- Add a drizzle of **lemony yogurt sauce** (Greek yogurt + lemon + dill).

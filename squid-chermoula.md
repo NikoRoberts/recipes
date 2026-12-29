@@ -35,7 +35,7 @@ This dish combines tender squid with a fragrant North African–style chermoula,
 ## 👩‍🍳 Method
 
 ### 1. Make the chermoula  
-Pound the **cumin**, **garlic**, **saffron water**, **ginger**, **paprika**, **turmeric**, and **cayenne** in a mortar and pestle until a paste forms.  
+Use a mortar and pestle to pound **1 tsp toasted cumin seeds**, **3 garlic cloves**, **1 tbsp saffron water**, **1 tsp ground ginger**, **½ tsp paprika**, **½ tsp turmeric** and **1 tsp cayenne pepper** into a paste.  
 Gradually work in **3 tbsp olive oil** to finish the chermoula.
 
 ### 2. Marinate the squid  
@@ -44,25 +44,25 @@ Cover and marinate for **30 minutes**.
 
 ### 3. Start the stew  
 Heat **2 tbsp olive oil** in a tagine or heavy-based frying pan over medium–low heat.  
-Add the **chopped onion** and cook for **5 minutes**, until soft and translucent.
+Add **1 chopped Spanish onion** and cook for **5 minutes**, until soft and translucent.
 
 ### 4. Cook the squid  
 Add the marinated squid to the pan.  
 Increase heat to medium–high and cook, stirring, for **5 minutes**.
 
 ### 5. Add tomatoes & seasoning  
-Add the **tomatoes**, **honey**, **lemon juice**, and **sea salt**.  
+Add **450 g diced tomatoes**, **2 tbsp honey** (or **1 tbsp** for less sweetness), the **juice of 1 lemon** and sea salt to taste.  
 Bring to the boil, then reduce heat to a gentle simmer.
 
 ### 6. Slow cook  
 Cover and cook for **about 1 hour**, until the squid is tender and the sauce rich.
 
 ### 7. Finish with potatoes  
-Add the **steamed potatoes** and gently combine.  
+Gently stir in **8 steamed new potatoes**.  
 Warm through for **5 minutes**.
 
 ### 8. Serve  
-Divide between four plates and finish with **coriander leaves** and **fresh chilli slices**.
+Divide between four plates and finish with **2 tbsp chopped coriander leaves** and **1 sliced long red chilli**.
 
 ---
 

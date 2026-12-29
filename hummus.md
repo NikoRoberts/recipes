@@ -16,22 +16,22 @@
 
 ## Instructions
 1. **Cook the chickpeas**  
-   - Drain and rinse the chickpeas.  
+   - Drain and rinse **2 × 400 g jars of chickpeas**.  
    - Place in boiling water, just enough to cover.  
-   - Add baking soda and cook for 20 minutes.  
+   - Add **1 tsp baking soda** and cook for 20 minutes.  
 
 2. **Prepare the flavour base**  
-   - Add lemon juice, garlic, and salt to a food processor.  
+   - Add **¼ cup lemon juice**, **2 garlic cloves** and **1 tsp salt** to a food processor.  
    - Process until finely chopped.  
    - Let mixture sit for 10 minutes to mellow.  
 
 3. **Blend the hummus**  
    - Drain and rinse the cooked chickpeas.  
    - Add to the food processor and blend until smooth.  
-   - Add nut butter, sesame oil, and olive oil. Blend again until creamy.  
+   - Blend in **1 tbsp nut butter**, **½ tbsp sesame oil** and **1 tbsp olive oil** until creamy, or use the variation below.  
 
 4. **Variation with sun-dried tomatoes**  
-   - Instead of olive oil and nut butter, blend in the sun-dried tomatoes in oil.  
+   - For the tomato version, skip the nut butter and both oils above. Blend in **¼ cup sun-dried tomatoes in oil**.  
    - Add a small dash of sesame oil for aroma.  
 
 ## Serving Suggestion

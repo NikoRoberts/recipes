@@ -26,7 +26,7 @@
 
 ## Instructions
 1. **Prepare the mixture**  
-   - In a large bowl, combine beetroot, oats, onion, garlic, eggs, olive oil, and crumbled feta.  
+   - In a large bowl, combine **5 cups shredded beetroot**, **2½ cups rolled oats**, **1 large chopped onion**, **4 chopped garlic cloves**, **5 eggs**, **3 tbsp olive oil** and **250 g crumbled feta**.  
    - Mix well and leave for 30 minutes to allow oats to soak up the liquid.  
 
 2. **Prepare toppings**  
@@ -34,7 +34,7 @@
 
 3. **Shape and cook**  
    - Shape the mixture into balls, then flatten into patties.  
-   - Heat coconut oil in a skillet.  
+   - Measure **3 tbsp coconut oil** for all the batches. Heat a little of it in a skillet.  
    - Fry patties in batches, adding more coconut oil as needed (the mixture absorbs it).  
    - Cook each side until golden and cooked through.  
 

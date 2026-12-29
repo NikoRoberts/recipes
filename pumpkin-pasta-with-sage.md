@@ -21,7 +21,7 @@ A cosy, autumn-style pasta with soft squash, fragrant sage, and toasted hazelnut
 ### 1. Cook the vegetables
 1. Heat **2 tbsp (≈30 ml) olive oil** in a large pot over medium heat.  
 2. Add **1 chopped onion** and cook for about **10 minutes**, until soft but not browned.  
-3. Add **1 kg cubed butternut squash**, **2 sliced garlic cloves**, and **a handful of chopped sage leaves**.  
+3. Add **1 kg cubed butternut squash**, **2 sliced garlic cloves**, and **10–12 chopped sage leaves**.  
 4. Stir for 1 minute, then pour in **500 ml vegetable stock**.  
 5. Bring to a boil, reduce heat, cover, and simmer for **15–20 minutes**, until the squash is tender.
 
@@ -41,7 +41,7 @@ A cosy, autumn-style pasta with soft squash, fragrant sage, and toasted hazelnut
 ---
 
 ### 4. Combine everything
-1. Add the drained **500 g cooked pasta** to the squash sauce.  
+1. Stir the drained pasta into the squash sauce.  
 2. Mix until evenly coated, adding more pasta water as needed for creaminess.  
 3. Season with **salt and pepper** to taste.  
 4. Stir in **most of the 50–70 g chopped hazelnuts**, keeping some aside for serving.
@@ -52,4 +52,4 @@ A cosy, autumn-style pasta with soft squash, fragrant sage, and toasted hazelnut
 Top with:
 - Remaining **hazelnuts**  
 - Extra **sage leaves** (fresh or lightly fried in a teaspoon of olive oil)  
-- **Grated parmesan/pecorino**, if you like  
+- **Grated parmesan/pecorino**, if you like

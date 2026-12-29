@@ -10,15 +10,15 @@
 
 1. **Cook the pasta**  
    - Bring a large pot of salted water to a boil.  
-   - Cook spaghetti until just al dente.  
+   - Cook **200 g spaghetti or tonnarelli** until just al dente.  
    - Reserve about 1 cup of pasta cooking water, then drain.  
 
 2. **Toast the pepper**  
-   - In a large skillet, toast the black pepper over medium heat for about 1 minute until fragrant.  
+   - In a large skillet, toast **2 tsp freshly cracked black pepper** over medium heat for about 1 minute until fragrant.  
    - Add a splash of reserved pasta water to create a peppery broth.  
 
 3. **Make the cheese paste**  
-   - In a bowl, combine finely grated Pecorino Romano with a ladle of hot pasta water.  
+   - In a bowl, combine **100 g finely grated Pecorino Romano** with a ladle of hot pasta water.  
    - Stir until it forms a creamy paste (this prevents clumping).  
 
 4. **Bring it together**  
@@ -31,4 +31,4 @@
 ## Tips
 - Use **very finely grated Pecorino Romano** for the smoothest sauce.  
 - Work **off the heat** when adding cheese to avoid clumping.  
-- The key is balancing cheese, pepper, and pasta water until glossy.  
+- The key is balancing cheese, pepper, and pasta water until glossy.

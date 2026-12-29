@@ -11,11 +11,11 @@
 
 ## Instructions
 1. **Prepare the spices**  
-   - Smash or coarsely grind the cardamom pods, star anise, cinnamon sticks, and peppercorns.  
-   - Coarsely grind the cloves.  
+   - Crush **3 tbsp green cardamom pods**, **3 tbsp star anise**, **4 cinnamon sticks** and **1 tbsp peppercorns** coarsely.  
+   - Coarsely grind **2 tbsp cloves**.  
 
 2. **Mix**  
-   - Combine all spices with the tea leaves and dried ginger.  
+   - Mix the crushed spices with **1 cup tea leaves** and **3 tbsp dried ginger**.  
    - Store in an airtight container.  
 
 3. **To Brew Chai Tea**  

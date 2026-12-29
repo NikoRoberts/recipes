@@ -18,7 +18,7 @@ It’s quick to make, full of protein, and perfect for freezing — a Mediterran
 | Crushed tomatoes | 400 g can |
 | Cooked chickpeas | 400 g can, drained |
 | Tuna in olive oil | 3 × 120 g tins |
-| Smoked paprika | 1 tsp |
+| Smoked paprika | 1½ tsp, divided |
 | Dried oregano | 1 tsp |
 | Lemon zest | 1 tsp |
 | Fresh dill or parsley | Small handful, chopped |
@@ -29,19 +29,19 @@ It’s quick to make, full of protein, and perfect for freezing — a Mediterran
 ## 👩‍🍳 Instructions
 
 ### 1. Roast the Vegetables  
-- Toss **400 g pumpkin** and **1 chopped capsicum** with **1 tbsp olive oil**, **½ tsp paprika**, and a pinch of salt.  
+- Toss **400 g cubed pumpkin or sweet potato** and **1 chopped capsicum** with **1 tbsp olive oil**, **½ tsp smoked paprika**, and a pinch of salt.  
 - Roast at **200 °C (400 °F)** for **25 minutes** until golden.  
 
 ### 2. Make the Base  
 - In a pot, heat **2 tbsp olive oil**.  
 - Add **1 diced onion** and **4 minced garlic cloves**; cook **5 minutes** until soft.  
-- Stir in **1 tsp paprika**, **1 tsp oregano**, and cook 30 seconds to bloom.  
-- Add **400 g crushed tomatoes** and **400 g chickpeas**.  
+- Stir in the remaining **1 tsp smoked paprika** and **1 tsp dried oregano**. Cook for 30 seconds.  
+- Add **1 × 400 g can of crushed tomatoes** and **1 × 400 g can of chickpeas**, drained.  
 - Simmer **10 minutes** on medium heat.  
 
 ### 3. Combine  
-- Stir in roasted vegetables and **3 tins of tuna (lightly flaked)**.  
-- Add **1 tsp lemon zest** and **fresh herbs**.  
+- Stir in the roasted vegetables and the lightly flaked tuna from **3 × 120 g tins**.  
+- Add **1 tsp lemon zest** and **a small handful of chopped dill or parsley**.  
 - Simmer gently for **5 more minutes** to meld flavours.  
 
 ---
@@ -56,4 +56,4 @@ It’s quick to make, full of protein, and perfect for freezing — a Mediterran
 ## 🍽️ Serving Suggestions
 - Serve over **brown rice, couscous, or bulgur wheat**.  
 - Garnish with a spoonful of **Greek yogurt** and a drizzle of **olive oil**.  
-- Add **baby spinach or kale** before reheating for extra greens.  
+- Add **baby spinach or kale** before reheating for extra greens.

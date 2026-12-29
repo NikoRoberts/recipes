@@ -24,11 +24,11 @@ This easy Red Lentil Dahl is a flavorful, 1-pot Indian curry made with red lenti
 
 ## Instructions
 
-1. Heat oil in a pan and cook onions for 5 minutes. Add garlic, ginger, and chili, then cook for a few more minutes.
-2. Lightly grind the cumin, coriander, and mustard seeds. Add them to the pan with turmeric and garam masala, cooking for 1 minute.
-3. Stir in lentils, tomatoes, coconut milk, and broth. Simmer for 15-20 minutes until thick.
-4. While the dahl is simmering rinse and cook your rice with 3 cups of water.
-5. Add spinach and lemon juice, stirring until spinach wilts. Serve warm.
+1. Heat **1 tsp olive or coconut oil** and cook **2 diced onions** for 5 minutes. Add **3 chopped garlic cloves**, **1 tbsp grated ginger** and **½ chopped red chili** and cook for a few more minutes.
+2. Lightly grind **½ tsp cumin seeds**, **½ tsp coriander seeds** and **½ tsp mustard seeds**. Add to the pan with **2 tsp turmeric** and **1 tsp garam masala** and cook for 1 minute.
+3. Stir in **1 cup rinsed red lentils**, **1 can (14 oz) chopped tomatoes**, **1 can (14 oz) coconut milk** and **2 cups vegetable broth**. Simmer for 15–20 minutes until thick.
+4. Meanwhile, rinse **1½ cups basmati rice** and cook in **3 cups water**.
+5. Stir in **2 handfuls of spinach** and the **juice of ½ lemon**. Once the spinach wilts, season with salt and pepper to taste and serve with the rice.
 
 ## Notes
 - Freezable: Let it cool completely and freeze in portions for up to 3 months.

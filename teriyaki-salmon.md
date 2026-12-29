@@ -20,23 +20,23 @@
 ## Instructions
 
 1. **Pickle the cucumber**  
-   - Toss sliced cucumber with rice vinegar in a bowl. Set aside to pickle while you prepare the rest.  
+   - Toss **½ thinly sliced cucumber** (about 175 g) with **1 tbsp Japanese rice vinegar** in a bowl. Set aside to pickle while you prepare the rest.  
 
 2. **Cook the salmon**  
    - Preheat your grill (broiler) to high.  
-   - Place salmon on a foil-lined tray and brush with 1 tbsp of the teriyaki marinade.  
+   - Place **2 salmon fillets** on a foil-lined tray and brush with **1 tbsp teriyaki marinade**.  
    - Grill for 8–10 minutes, until cooked through.  
 
 3. **Prepare edamame & noodles**  
-   - Boil the edamame for 2 minutes, drain, and rinse under cold water. Set aside.  
-   - Refill the pan with boiling water, cook the soba noodles for 5 minutes. Drain and rinse under cold water, pat dry, and toss with sesame oil.  
+   - Boil **120 g frozen edamame** for 2 minutes, drain, and rinse under cold water. Set aside.  
+   - Refill the pan with boiling water and cook **200 g soba noodles** for 5 minutes. Drain and rinse under cold water, pat dry, and toss with **1 tsp toasted sesame oil**.  
 
 4. **Assemble the bowls**  
    - Divide the soba noodles between two bowls.  
    - Add the pickled cucumber, edamame, and salmon to each bowl.  
    - Mix the remaining 2 tbsp teriyaki marinade with the cucumber vinegar, then drizzle over the bowls.  
-   - Sprinkle with spring onions and black sesame seeds before serving.  
+   - Sprinkle with **2 finely chopped spring onions** and **1 tsp black sesame seeds** before serving.  
 
 ## Quick Notes
 - **Noodle swaps**: You can replace soba with rice noodles, udon, or egg noodles.  
-- **Make it vegetarian**: Swap salmon for tofu or tempeh.  
+- **Make it vegetarian**: Swap salmon for tofu or tempeh.

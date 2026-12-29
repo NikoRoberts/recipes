@@ -32,26 +32,26 @@
 ## Instructions
 
 1. **Marinate the Chicken**  
-   - Combine chicken with all marinade ingredients.  
+   - Coat **800 g chicken pieces** with **½ cup plain yogurt**, **1½ tbsp minced garlic**, **1 tbsp grated ginger**, **2 tsp garam masala**, **1 tsp turmeric**, **1 tsp ground cumin**, **1 tsp red chili powder** and **1 tsp salt**.  
    - Let rest for at least 30 minutes (or refrigerate overnight).  
 
 2. **Cook the Chicken**  
-   - Heat oil in a large skillet over medium-high heat.  
+   - Heat **2 tbsp olive oil** in a large skillet over medium-high heat.  
    - Cook the chicken in batches, browning each side for 3 minutes.  
    - Set aside.  
 
 3. **Make the Sauce**  
-   - In the same pan, heat ghee (or butter/oil).  
-   - Sauté onion until softened (about 6 minutes), scraping up browned bits.  
-   - Add garlic, ginger, cumin, garam masala, coriander, and chili powder. Cook until fragrant.  
-   - Stir in crushed tomatoes, salt, and sugar. Bring to a simmer and cook for 10–15 minutes, letting the sauce thicken.  
+   - In the same pan, heat **2 tbsp ghee** (or **1 tbsp butter** and **1 tbsp oil**).  
+   - Sauté **1 large chopped onion** until softened (about 6 minutes), scraping up browned bits.  
+   - Add **1½ tbsp minced garlic**, **1 tbsp grated ginger**, **1½ tsp ground cumin**, **1½ tsp garam masala**, **1 tsp ground coriander** and **1 tsp red chili powder** or less to taste. Cook until fragrant.  
+   - Stir in **400 g crushed tomatoes**, **1¼ tsp salt** and **1 tbsp sugar**. Bring to a simmer and cook for 10–15 minutes, letting the sauce thicken.  
 
 4. **Blend & Enrich (Optional)**  
    - Blend the sauce until smooth (immersion blender or regular blender).  
-   - Stir in cream (or evaporated milk) and fenugreek, then adjust seasoning.  
+   - Stir in **1 cup heavy cream or evaporated milk** and, if using, **½ tsp dried fenugreek leaves**. Adjust the seasoning.  
 
 5. **Finish Cooking**  
    - Return chicken to the pan and simmer until cooked through and flavors meld.  
 
 6. **Garnish & Serve**  
-   - Garnish with fresh coriander and serve with rice or naan.  
+   - Garnish with fresh coriander and serve with rice or naan.

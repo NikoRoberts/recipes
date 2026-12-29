@@ -12,8 +12,8 @@
 
 ## Instructions
 1. **Prepare the mixture**  
-   - In a skillet, heat oil and sauté mushrooms until softened.  
-   - In a large bowl, combine wallaby meat, sautéed mushrooms, bread cubes, garlic, capers, tamari/soy, and eggs.  
+   - Heat **1 tbsp oil** in a skillet and sauté **100 g finely chopped mushrooms** until softened.  
+   - Combine **500 g wallaby meat** (or beef or lamb) with the mushrooms, **2 slices of cubed bread**, **2 tsp minced garlic**, **2 tsp chopped capers**, **1 tbsp tamari or soy sauce** and **2 eggs**.  
 
 2. **Form patties**  
    - Mix gently until just combined (do not overmix).  

@@ -33,7 +33,7 @@ These baked dumplings are a one-pan wonder — baked until crisp on the outside 
 
 ### 1. Preheat & prepare  
 Preheat your oven to **220 °C (425 °F)**.  
-Heat a large ovenproof skillet over medium-high heat with **2 tbsp vegetable oil** and **1 tbsp sesame oil**.
+Heat a large ovenproof skillet over medium-high heat with **2 tbsp vegetable or olive oil** and, if using, **1 tbsp sesame oil**.
 
 ### 2. Brown the dumplings  
 Place **24 frozen dumplings** in the skillet, flat side down, in a single layer.  
@@ -80,4 +80,3 @@ Serve hot with rice, noodles, or greens.
 ---
 
 > A crowd-pleasing weeknight favourite: minimal hands-on time, maximum flavour.
-

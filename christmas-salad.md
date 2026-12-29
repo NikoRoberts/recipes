@@ -32,11 +32,11 @@ This vibrant salad combines leafy greens, sweet citrus, crunchy nuts, and salty 
 ## 👩‍🍳 Method
 
 1. **Make the vinaigrette**  
-   In a small bowl or jar, whisk together **orange zest**, **orange juice**, **apple cider vinegar**, **honey**, **Dijon mustard**, **poppy seeds**, and **salt**.  
+   In a small bowl or jar, whisk together **1 tbsp orange zest**, **2 tbsp fresh orange juice**, **2 tbsp apple cider vinegar**, **2 tbsp honey**, **2 tsp Dijon mustard**, **½ tsp poppy seeds** and kosher salt to taste.  
    Slowly drizzle in **⅓ cup olive oil** while whisking until emulsified.
 
 2. **Assemble the salad**  
-   In a large serving bowl, combine **mixed greens**, **red onion**, **mandarin segments**, **pomegranate seeds**, **feta**, and **candied pecans**.
+   In a large serving bowl, combine **6 cups mixed greens**, **¼ cup sliced red onion**, **1 cup mandarin segments**, **½ cup pomegranate seeds**, **½ cup crumbled feta** and **½ cup candied pecans**.
 
 3. **Dress and serve**  
    Drizzle over the orange vinaigrette just before serving.  
